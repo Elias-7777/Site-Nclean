@@ -10,8 +10,8 @@ index.html     conteúdo, SEO e tags de compartilhamento (og:)
 styles.css     visual (cores, fontes, layout para celular)
 script.js      interações: menu, hero por perfil, ciclo, formulário → WhatsApp
 assets/
-  logo.png         logo (provisória, 150 px: trocar pela versão em alta resolução)
-  og-image.jpg     imagem da prévia do link (1200×630)
+  logo.png         logo 
+  og-image.jpg     imagem da prévia do link 
   fotos/           fotos da Unidade Piloto
 ```
 
